@@ -6,7 +6,7 @@
 >
 	<title>NOT Pulling Probability Calculator</title>
 	<rect width="512" height="512" fill="#D3E6FF" />
-	<g stroke="#0C4C86" stroke-width="14" stroke-linejoin="round">
+	<g stroke="#001C38" stroke-width="14" stroke-linejoin="round">
 		<ellipse cx="256" cy="316" rx="120" ry="28" fill="#A0CAFF" />
 		<g transform="translate(-10 -12) rotate(-25 236 196)">
 			<path d="M116 196A120 120 0 0 1 356 196Z" fill="#2C6BA8" />
@@ -30,15 +30,15 @@
 		pathLength="100"
 		fill="none"
 		stroke="#2C6BA8"
-		stroke-width="12"
+		stroke-width="16"
 		stroke-linecap="round"
-		stroke-dasharray="4.5 8"
-		stroke-dashoffset="2.25"
+		stroke-dasharray="2.5 10"
+		stroke-dashoffset="1.25"
 	/>
 	<path
 		d="M136 316A120 28 0 0 0 376 316A120 120 0 0 1 136 316Z"
 		fill="#FFFFFF"
-		stroke="#0C4C86"
+		stroke="#001C38"
 		stroke-width="14"
 		stroke-linejoin="round"
 	/>
