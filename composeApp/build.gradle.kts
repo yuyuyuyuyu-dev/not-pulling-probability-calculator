@@ -24,7 +24,6 @@ ktlint {
 
 detekt {
     source.setFrom("src")
-    config.setFrom(rootProject.files("config/detekt/detekt.yml"))
     buildUponDefaultConfig = true
 }
 
@@ -50,7 +49,7 @@ kotlin {
             implementation(libs.myComposables)
             implementation(libs.kotlin.inject.runtime)
         }
-        wasmJsTest.dependencies {
+        webTest.dependencies {
             implementation(libs.kotlin.test)
             implementation(libs.compose.uiTest)
         }
