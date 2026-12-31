@@ -28,6 +28,10 @@ detekt {
 }
 
 kotlin {
+    compilerOptions {
+        allWarningsAsErrors = true
+    }
+
     @OptIn(ExperimentalWasmDsl::class)
     wasmJs {
         browser()
